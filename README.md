@@ -157,6 +157,3 @@ curl -X DELETE http://localhost:3001/api/search-hotels/demo-cancel-1
 - Uses **`ActivityCancellationType.TRY_CANCEL`** so fast results return immediately without waiting for slow supplier sockets to finish tearing down.
 - No database, response caching, rate limiting, or authentication (out of scope for this assignment).
 
-## Reviewer Access
-
-If sharing via a private GitHub repository, please grant read access to `kaushal@tripare.com`.
